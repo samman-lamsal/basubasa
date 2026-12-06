@@ -56,7 +56,7 @@ npm run dev
 
 ## About
 
-Built by **Samman Lamsal** (MASARP STUDIO), aged 18, as a solo project: design, frontend, backend, moderation tools and the legal side.
+Built by **Samman Lamsal** (MASARP STUDIO), as a solo project: design, frontend, backend, moderation tools and the legal side.
 
 ## Licence
 
