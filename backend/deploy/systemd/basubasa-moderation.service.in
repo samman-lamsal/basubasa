@@ -1,0 +1,20 @@
+# TEMPLATE ONLY - UNRESOLVED. DO NOT INSTALL OR ENABLE WITHOUT INDEPENDENT DEPLOYMENT APPROVAL.
+# Replace tokens only after deployment/security review. No secrets or active unit changes here.
+[Unit]
+Description=Basubasa media safety moderation cycle (TEMPLATE ONLY)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=@RUN_USER@
+WorkingDirectory=@APP_DIR@
+RuntimeDirectory=basubasa-moderation
+RuntimeDirectoryMode=0700
+ExecStart=/usr/bin/flock -n /run/basubasa-moderation/worker.lock /usr/bin/timeout --signal=TERM --kill-after=10s 170s @NODE_BIN@ @APP_DIR@/scripts/mediaSafetyRunOnce.js
+TimeoutStartSec=185s
+NoNewPrivileges=true
+CPUQuota=80%
+Nice=10
+
+# TEMPLATE ONLY - NO [Install] SECTION: not independently deployable.

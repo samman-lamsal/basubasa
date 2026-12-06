@@ -1,0 +1,8 @@
+node_modules
+frontend/node_modules
+frontend/dist
+frontend/tsconfig.tsbuildinfo
+*.stackdump
+.env
+.env.local
+backend/.env

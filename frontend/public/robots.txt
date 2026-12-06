@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /media/
+Disallow: /admin/
+Disallow: /settings
+
+Sitemap: https://basubasa.com/sitemap.xml

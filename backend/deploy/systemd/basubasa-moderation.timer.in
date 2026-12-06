@@ -1,0 +1,12 @@
+# TEMPLATE ONLY - DO NOT INSTALL OR ENABLE WITHOUT INDEPENDENT DEPLOYMENT APPROVAL.
+[Unit]
+Description=Basubasa media safety moderation timer (TEMPLATE ONLY)
+
+[Timer]
+Unit=basubasa-moderation.service
+OnBootSec=5min
+OnUnitInactiveSec=10min
+Persistent=false
+
+[Install]
+WantedBy=timers.target

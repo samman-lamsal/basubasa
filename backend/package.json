@@ -1,0 +1,41 @@
+{
+  "name": "socialapp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:batch1:source": "node --test tests/batch1-source.test.js",
+    "test": "node --test tests/smoke.test.js",
+    "test:integration": "node --test tests/integration-flow.test.js",
+    "test:all": "npm test && npm run test:integration && npm run test:moderation && npm run test:suspension && npm run test:ban && npm run test:anonymous && npm run test:reels && npm run test:auth-sessions && npm run test:media-profile && npm run test:follow-block",
+    "test:moderation": "node --test tests/moderation-flow.test.js",
+    "test:suspension": "node --test tests/suspension-flow.test.js",
+    "test:ban": "node --test tests/ban-flow.test.js",
+    "test:anonymous": "node --test tests/anonymous-context-flow.test.js",
+    "test:reels": "node --test tests/reels-flow.test.js",
+    "test:auth-sessions": "node --test tests/auth-session-flow.test.js",
+    "test:media-profile": "node --test tests/media-profile-flow.test.js",
+    "test:follow-block": "node --test tests/follow-block-flow.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1149.0",
+    "@aws-sdk/client-sesv2": "^3.1150.0",
+    "@aws-sdk/client-sqs": "^3.1150.0",
+    "@aws-sdk/s3-request-presigner": "^3.1149.0",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.5",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.7.1",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.4.0",
+    "pg": "^8.23.1",
+    "resend": "^6.32.1",
+    "sharp": "^0.35.5",
+    "zod": "^4.6.5"
+  }
+}
